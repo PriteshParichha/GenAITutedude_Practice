@@ -1,0 +1,4 @@
+Hello, this is a test file.
+This file is used for demonstrating file handling in Python.
+Have a great day!
+This line is appended to the file.
