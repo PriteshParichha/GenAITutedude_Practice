@@ -1,0 +1,101 @@
+# GitHub Setup and Push Steps
+
+## 1. Initialize Git Repository
+
+```bash
+git init
+```
+
+## 2. Set Main Branch
+
+```bash
+git branch -M main
+```
+
+## 3. Add GitHub Remote Repository
+
+```bash
+git remote add origin https://github.com/PriteshParichha/GenAITutedude_Practice.git
+```
+
+Verify the remote:
+
+```bash
+git remote -v
+```
+
+## 4. Create .gitignore
+
+Create a `.gitignore` file in the project root:
+
+```text
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+```
+
+This prevents unnecessary files from being uploaded to GitHub.
+
+## 5. Add Project Files
+
+```bash
+git add .
+```
+
+Verify staged files:
+
+```bash
+git status
+```
+
+## 6. Commit Changes
+
+```bash
+git commit -m "Initial Python learning project"
+```
+
+Verify commit:
+
+```bash
+git log --oneline
+```
+
+## 7. Push to GitHub
+
+```bash
+git push -u origin main
+```
+
+## 8. Future Updates
+
+After making changes:
+
+```bash
+git add .
+git commit -m "Description of changes"
+git push
+```
+
+## Project Structure
+
+```text
+python/
+├── .gitignore
+├── app.py
+├── requirements.txt
+├── python_basics/
+│   ├── variables.ipynb
+│   ├── datatype.ipynb
+│   ├── Operators.ipynb
+│   └── ...
+└── python_conda_jupyter_vscode_complete_setup_guide.md
+```
+
+## Notes
+
+* Do not commit the `venv` folder.
+* Keep notebook outputs minimal before pushing.
+* Commit frequently with meaningful messages.
+* Push changes regularly to GitHub for backup and version control.
